@@ -1,0 +1,189 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #050510;
+    color: #00ffcc;
+    font-family: "Courier New", monospace;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+
+/* MAIN GAME BOX */
+
+.game-container {
+    width: 100%;
+    max-width: 1000px;
+
+    background: #080818;
+
+    border: 2px solid #00ffcc;
+
+    box-shadow: 0 0 30px #00ffcc44;
+}
+
+
+/* HEADER */
+
+header {
+    padding: 20px 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-bottom: 1px solid #00ffcc66;
+}
+
+header h1 {
+    letter-spacing: 4px;
+    text-shadow: 0 0 15px #00ffcc;
+}
+
+.stats {
+    display: flex;
+    gap: 25px;
+}
+
+
+/* GAME AREA */
+
+.game-wrapper {
+    position: relative;
+
+    width: 100%;
+    height: 500px;
+
+    overflow: hidden;
+}
+
+
+/* CANVAS */
+
+canvas {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    background: #050510;
+
+    cursor: pointer;
+}
+
+
+/* START / GAME OVER SCREEN */
+
+.screen {
+    position: absolute;
+
+    inset: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    background: #050510e8;
+}
+
+.screen h2 {
+    font-size: 40px;
+
+    margin-bottom: 20px;
+
+    letter-spacing: 3px;
+
+    text-shadow: 0 0 20px #00ffcc;
+}
+
+.screen p {
+    margin: 10px;
+}
+
+
+/* BUTTONS */
+
+button {
+    margin: 20px;
+
+    padding: 15px 35px;
+
+    background: transparent;
+
+    border: 2px solid #00ffcc;
+
+    color: #00ffcc;
+
+    font-family: inherit;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #00ffcc;
+    color: #050510;
+
+    box-shadow: 0 0 25px #00ffcc;
+}
+
+
+.hidden {
+    display: none;
+}
+
+
+.controls {
+    opacity: 0.7;
+    font-size: 13px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    .stats {
+        gap: 15px;
+        font-size: 13px;
+    }
+
+    .game-wrapper {
+        height: 400px;
+    }
+
+    .screen h2 {
+        font-size: 30px;
+    }
+
+}
